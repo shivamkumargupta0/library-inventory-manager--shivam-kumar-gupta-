@@ -1,0 +1,42 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.pyd
+
+# Ignore compiled python files
+*.py[cod]
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Windows system files
+Thumbs.db
+Desktop.ini
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore python bytecode metadata folders
+*.pytest_cache/
+*.mypy_cache/
+*.ruff_cache/
+
+# Ignore build and distribution folders (not needed now but good practice)
+build/
+dist/
+*.egg-info/
+
+# Ignore any backup files
+*~
